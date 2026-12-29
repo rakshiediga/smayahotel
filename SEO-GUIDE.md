@@ -4,7 +4,7 @@ Website ondara melene Google alli **#1** baralla, aadre **website + Google Busin
 
 ## 1. Website Alli Update Madbekada Details
 Replace these placeholders before publishing:
-- **Phone & WhatsApp Number**: `919845000000` / `+91 98450 00000` in [index.html](index.html) and [script.js](script.js).
+- **Phone & WhatsApp Number**: `919482209097` / `+91 94822 09097` in [index.html](index.html) and [script.js](script.js).
 - **Exact Street Address & Pincode**: Replace `Main Road, Near Bus Stand, Thirthahalli` in [index.html](index.html) (both visible section and JSON-LD schema).
 - **Exact Google Maps Pin**: Update the `iframe` embed URL and `geo` latitude/longitude inside `index.html`.
 - **Domain Name**: Replace `https://smayahotel.com` in `index.html`, `robots.txt`, and `sitemap.xml` with your real domain (e.g. `smayahotel.in`).
