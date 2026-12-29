@@ -100,17 +100,37 @@ button {
 }
 
 .brand-mark {
-  width: 40px;
-  height: 40px;
-  border-radius: 10px;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
   background: var(--forest);
   color: var(--gold);
   font-family: var(--font-display);
-  font-size: 1.4rem;
+  font-size: 1.45rem;
   font-weight: 700;
   display: grid;
   place-items: center;
   flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+  border: 1.5px solid var(--gold);
+  box-shadow: 0 3px 10px rgba(28, 49, 36, 0.22);
+}
+
+.brand-bridge img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.55) contrast(1.08);
+}
+
+.brand-letter {
+  position: relative;
+  z-index: 2;
+  color: #f6d58e;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.65);
 }
 
 .brand-text {
@@ -865,7 +885,43 @@ button {
   object-fit: cover;
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-md);
+}
+
+.bridge-banner {
+  position: relative;
   margin-bottom: 2.75rem;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.bridge-banner img {
+  margin-bottom: 0;
+}
+
+.bridge-caption {
+  position: absolute;
+  bottom: 1rem;
+  left: 1rem;
+  background: rgba(20, 34, 25, 0.86);
+  backdrop-filter: blur(6px);
+  color: #fff;
+  padding: 0.7rem 1.05rem;
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  border-left: 3px solid var(--gold);
+}
+
+.bridge-caption span {
+  font-size: 0.78rem;
+  color: #f6d58e;
+  font-weight: 600;
+}
+
+.bridge-caption strong {
+  font-family: var(--font-display);
+  font-size: 0.96rem;
 }
 
 .why-grid {
