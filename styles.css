@@ -636,13 +636,27 @@ button {
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: var(--radius-md);
-  padding: 1.35rem;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.menu-card-img {
+  width: 100%;
+  aspect-ratio: 640 / 420;
+  object-fit: cover;
+  display: block;
+}
+
+.menu-card-body {
+  padding: 1.25rem 1.35rem 1.35rem;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 0.75rem;
-  box-shadow: var(--shadow-sm);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  gap: 0.7rem;
+  flex: 1;
 }
 
 .menu-card:hover {
