@@ -217,10 +217,36 @@
 
   <main>
     <!-- Hero Section -->
-    <section class="hero">
-      <div class="hero-media hero-photo" aria-hidden="true">
-        <img src="images/thirthahalli-bridge.jpg" alt="" width="1200" height="675" fetchpriority="high">
+    <section class="hero" id="hero">
+      <div class="hero-media hero-slider" id="heroSlider" aria-hidden="true">
+        <div class="hero-slide active" data-caption="Thirthahalli Tunga Bridge · ತೀರ್ಥಹಳ್ಳಿ ತುಂಗಾ ಸೇತುವೆ">
+          <img src="images/thirthahalli-bridge.jpg" alt="" width="1200" height="675" fetchpriority="high">
+        </div>
+        <div class="hero-slide" data-caption="Chicken Kasthuri Special · ಚಿಕನ್ ಕಸ್ತೂರಿ">
+          <img src="images/chicken-kasthuri.jpg" alt="" width="800" height="525" loading="eager">
+        </div>
+        <div class="hero-slide" data-caption="Chicken Biryani · ಚಿಕನ್ ಬಿರಿಯಾನಿ">
+          <img src="images/chicken-biryani.jpg" alt="" width="800" height="525" loading="lazy">
+        </div>
+        <div class="hero-slide" data-caption="Malnad Fish Meals · ಫಿಶ್ ಮೀಲ್ಸ್">
+          <img src="images/fish-meals.jpg" alt="" width="800" height="525" loading="lazy">
+        </div>
+        <div class="hero-slide" data-caption="Kuri Boti Curry · ಕುರಿ ಬೋಟಿ ಕರಿ">
+          <img src="images/boti.jpg" alt="" width="800" height="525" loading="lazy">
+        </div>
         <div class="hero-overlay"></div>
+      </div>
+
+      <!-- Hero Slide Caption & Dots -->
+      <div class="hero-slider-ui">
+        <span class="hero-slide-caption" id="heroSlideCaption">Thirthahalli Tunga Bridge · ತೀರ್ಥಹಳ್ಳಿ ತುಂಗಾ ಸೇತುವೆ</span>
+        <div class="hero-dots" id="heroDots" role="tablist" aria-label="Hero showcase slides">
+          <button class="hero-dot active" type="button" data-slide="0" aria-label="Slide 1: Thirthahalli Bridge"></button>
+          <button class="hero-dot" type="button" data-slide="1" aria-label="Slide 2: Chicken Kasthuri Special"></button>
+          <button class="hero-dot" type="button" data-slide="2" aria-label="Slide 3: Chicken Biryani"></button>
+          <button class="hero-dot" type="button" data-slide="3" aria-label="Slide 4: Fish Meals"></button>
+          <button class="hero-dot" type="button" data-slide="4" aria-label="Slide 5: Kuri Boti Curry"></button>
+        </div>
       </div>
 
       <div class="container hero-content">
