@@ -750,6 +750,31 @@ button {
   flex: 1;
 }
 
+.dish-rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding-top: 0.65rem;
+  margin-top: 0.25rem;
+  border-top: 1px dashed var(--line);
+}
+
+.rating-stars {
+  color: var(--gold);
+  font-size: 0.96rem;
+  letter-spacing: 0.06em;
+  line-height: 1;
+}
+
+.rating-score {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--forest);
+  background: #fdf3dc;
+  padding: 0.14rem 0.5rem;
+  border-radius: 999px;
+}
+
 .menu-note {
   text-align: center;
   margin-top: 1.75rem;
