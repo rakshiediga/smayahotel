@@ -1,6 +1,6 @@
 /* ============================================================
    Smaya Hotel Thirthahalli — Information Website Scripts
-   Handles mobile menu, category filters & scroll animations
+   Mobile menu, EN/ಕನ್ನಡ language switcher, filters & animations
    ============================================================ */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -27,6 +27,28 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
   }
+
+  /* ---------- Bilingual EN / ಕನ್ನಡ Switcher ---------- */
+  const langBtns = document.querySelectorAll('.lang-btn');
+  const translatableEls = document.querySelectorAll('[data-en][data-kn]');
+
+  function setLanguage(lang) {
+    document.documentElement.lang = lang === 'kn' ? 'kn' : 'en';
+    translatableEls.forEach((el) => {
+      const value = lang === 'kn' ? el.dataset.kn : el.dataset.en;
+      if (value) el.innerHTML = value;
+    });
+    langBtns.forEach((btn) => {
+      btn.classList.toggle('active', btn.dataset.lang === lang);
+    });
+    try {
+      localStorage.setItem('smaya_lang', lang);
+    } catch (_) {}
+  }
+
+  langBtns.forEach((btn) => {
+    btn.addEventListener('click', () => setLanguage(btn.dataset.lang));
+  });
 
   /* ---------- Menu Category Filtering ---------- */
   const filterBtns = document.querySelectorAll('.filter-btn');
