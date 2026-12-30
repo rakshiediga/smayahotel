@@ -103,18 +103,21 @@ button {
   width: 44px;
   height: 44px;
   border-radius: 12px;
-  background: var(--forest);
-  color: var(--gold);
-  font-family: var(--font-display);
-  font-size: 1.45rem;
-  font-weight: 700;
   display: grid;
   place-items: center;
   flex-shrink: 0;
   position: relative;
   overflow: hidden;
-  border: 1.5px solid var(--gold);
-  box-shadow: 0 3px 10px rgba(28, 49, 36, 0.22);
+  border: none;
+  background: transparent;
+  box-shadow: 0 4px 12px rgba(28, 49, 36, 0.25);
+}
+
+.brand-mark img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
 }
 
 .brand-bridge img {
@@ -2148,4 +2151,83 @@ body {
 
 .footer-bottom {
   border-top: 1px solid rgba(246, 213, 142, 0.18);
+}
+
+/* Real Original Photos Gallery & Visiting Card */
+.real-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.4rem;
+  margin-top: 2rem;
+}
+
+.real-photo-card {
+  background: var(--surface);
+  border: 1px solid rgba(212, 155, 56, 0.35);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.real-photo-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.real-photo-card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+}
+
+.real-photo-card figcaption {
+  padding: 0.9rem 1.15rem;
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.real-photo-card figcaption strong {
+  color: var(--forest);
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+}
+
+.visiting-card-wrap {
+  margin-top: 2.5rem;
+  text-align: center;
+}
+
+.visiting-card-figure {
+  max-width: 560px;
+  margin: 1.25rem auto 0;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 2px solid rgba(212, 155, 56, 0.48);
+  box-shadow: 0 16px 38px rgba(28, 49, 36, 0.18);
+  background: var(--surface);
+}
+
+.visiting-card-figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.visiting-card-figure figcaption {
+  padding: 0.85rem 1.1rem;
+  background: var(--forest);
+  color: #f6d58e;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+@media (max-width: 720px) {
+  .real-gallery-grid {
+    grid-template-columns: 1fr;
+  }
 }
