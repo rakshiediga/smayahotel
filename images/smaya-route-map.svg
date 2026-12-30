@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="mapTitle mapDesc">
+  <title id="mapTitle">Smaya Hotel Location Map — Agumbe - Thirthahalli Rd (NH-169A)</title>
+  <desc id="mapDesc">Simple road diagram showing Agumbe - Thirthahalli Rd (NH-169A) with Agumbe and Udupi to the bottom-left, Shivamogga to the top-right, and Smaya Hotel pinned at Doddamane Keri (13.689801, 75.239847).</desc>
+
+  <defs>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#1c3124" flood-opacity="0.16"/>
+    </filter>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#faf6ee"/>
+      <stop offset="100%" stop-color="#f2ebdd"/>
+    </linearGradient>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#d49b38"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="620" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Malnad contour / grid lines -->
+  <g stroke="#e2d9c8" stroke-width="1" fill="none" opacity="0.7">
+    <path d="M0 160 Q280 120 560 190 T1200 150"/>
+    <path d="M0 470 Q320 420 680 510 T1200 450"/>
+    <circle cx="960" cy="480" r="140"/>
+    <circle cx="960" cy="480" r="95"/>
+    <circle cx="190" cy="170" r="120"/>
+    <circle cx="190" cy="170" r="72"/>
+  </g>
+
+  <!-- Title Block -->
+  <text x="56" y="72" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#1c3124">Smaya Hotel — Location Map</text>
+  <line x1="56" y1="88" x2="290" y2="88" stroke="#d49b38" stroke-width="3" stroke-linecap="round"/>
+  <text x="56" y="114" font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="600" fill="#5c534a">Agumbe – Thirthahalli Rd (NH-169A)  ·  Doddamane Keri, Thirthahalli 577432</text>
+
+  <!-- Single Straight Diagonal Highway (Matching Google Maps Angle) -->
+  <!-- Road outer border -->
+  <line x1="-20" y1="590" x2="1220" y2="85" stroke="#142219" stroke-width="58" stroke-linecap="round"/>
+  <!-- Road surface -->
+  <line x1="-20" y1="590" x2="1220" y2="85" stroke="#1c3124" stroke-width="50" stroke-linecap="round"/>
+  <!-- Dashed gold centerline -->
+  <line x1="40" y1="566" x2="1160" y2="109" stroke="#d49b38" stroke-width="3.5" stroke-dasharray="16 14" stroke-linecap="round"/>
+
+  <!-- Road Name along the highway -->
+  <g transform="translate(610, 332) rotate(-22.2)">
+    <rect x="-155" y="-44" width="310" height="24" rx="12" fill="#faf6ee" opacity="0.92"/>
+    <text x="0" y="-27" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1c3124">Agumbe – Thirthahalli Rd  (NH-169A)</text>
+  </g>
+
+  <!-- Nearby Real Landmarks (Subtle dots) -->
+  <g font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#5c534a">
+    <!-- The Original Abharan Jewellers -->
+    <circle cx="525" cy="286" r="5" fill="#1c3124"/>
+    <text x="515" y="272" text-anchor="end">Abharan Jewellers</text>
+
+    <!-- Bismillah Grand -->
+    <circle cx="385" cy="368" r="5" fill="#1c3124"/>
+    <text x="372" y="356" text-anchor="end">Bismillah Grand</text>
+
+    <!-- Glamour Care (opposite side) -->
+    <circle cx="670" cy="368" r="5" fill="#1c3124"/>
+    <text x="684" y="384" text-anchor="start">Glamour Care</text>
+
+    <!-- Theertha Restaurant & BAR -->
+    <circle cx="775" cy="200" r="5" fill="#1c3124"/>
+    <text x="763" y="188" text-anchor="end">Theertha Restaurant</text>
+  </g>
+
+  <!-- Bottom-Left Direction Pill: AGUMBE / UDUPI -->
+  <g filter="url(#shadow)">
+    <rect x="44" y="458" width="286" height="66" rx="33" fill="#1c3124" stroke="#d49b38" stroke-width="2"/>
+    <text x="187" y="488" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" fill="#f6d58e">↙  AGUMBE / UDUPI</text>
+    <text x="187" y="510" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#ffffff" opacity="0.88">NH-169A  ·  Agumbe ~32 km</text>
+  </g>
+
+  <!-- Top-Right Direction Pill: SHIVAMOGGA -->
+  <g filter="url(#shadow)">
+    <rect x="866" y="156" width="290" height="66" rx="33" fill="#1c3124" stroke="#d49b38" stroke-width="2"/>
+    <text x="1011" y="186" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" fill="#f6d58e">SHIVAMOGGA  ↗</text>
+    <text x="1011" y="208" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#ffffff" opacity="0.88">NH-169A / NH-169  ·  ~60 km</text>
+  </g>
+
+  <!-- Center Highway Direction Arrows -->
+  <line x1="340" y1="444" x2="292" y2="464" stroke="#d49b38" stroke-width="4" marker-end="url(#arrowGold)"/>
+  <line x1="820" y1="248" x2="868" y2="228" stroke="#d49b38" stroke-width="4" marker-end="url(#arrowGold)"/>
+
+  <!-- SMAYA HOTEL Pin -->
+  <g filter="url(#shadow)" transform="translate(592, 338)">
+    <!-- Pulse ring -->
+    <circle cx="0" cy="0" r="22" fill="#b4532a" opacity="0.22"/>
+    <circle cx="0" cy="0" r="10" fill="#b4532a" stroke="#ffffff" stroke-width="3"/>
+    <!-- Pin teardrop -->
+    <path d="M 0 -4 C -18 -24 -28 -36 -28 -52 A 28 28 0 1 1 28 -52 C 28 -36 18 -24 0 -4 Z" fill="#b4532a" stroke="#ffffff" stroke-width="3"/>
+    <circle cx="0" cy="-52" r="11" fill="#faf6ee"/>
+    <text x="0" y="-47" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#1c3124">S</text>
+
+    <!-- Label Card -->
+    <rect x="40" y="-82" width="276" height="68" rx="14" fill="#ffffff" stroke="#b4532a" stroke-width="2.5"/>
+    <text x="58" y="-51" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#b4532a">SMAYA HOTEL</text>
+    <text x="58" y="-28" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#5c534a">GPS: 13.689801, 75.239847</text>
+  </g>
+
+  <!-- Compass Rose (Bottom Right) -->
+  <g transform="translate(1110, 526)">
+    <circle cx="0" cy="0" r="34" fill="#ffffff" stroke="#e2d9c8" stroke-width="2"/>
+    <polygon points="0,-24 6,-4 0,-8 -6,-4" fill="#1c3124"/>
+    <polygon points="0,24 6,4 0,8 -6,4" fill="#d49b38"/>
+    <polygon points="24,0 4,6 8,0 4,-6" fill="#d49b38"/>
+    <polygon points="-24,0 -4,6 -8,0 -4,-6" fill="#d49b38"/>
+    <text x="0" y="-39" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#1c3124">N</text>
+  </g>
+
+  <!-- Footer Strip -->
+  <rect x="0" y="582" width="1200" height="38" fill="#1c3124"/>
+  <text x="600" y="606" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f6d58e">Doddamane Keri, Thirthahalli, Karnataka 577432  ·  Call / WhatsApp: +91 94822 09097</text>
+</svg>

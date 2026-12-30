@@ -50,6 +50,14 @@ document.addEventListener('DOMContentLoaded', () => {
     btn.addEventListener('click', () => setLanguage(btn.dataset.lang));
   });
 
+  // Restore saved language across all pages
+  try {
+    const savedLang = localStorage.getItem('smaya_lang');
+    if (savedLang === 'kn' || savedLang === 'en') {
+      setLanguage(savedLang);
+    }
+  } catch (_) {}
+
   /* ---------- Menu Category Filtering ---------- */
   const filterBtns = document.querySelectorAll('.filter-btn');
   const menuCards = document.querySelectorAll('.menu-card');
