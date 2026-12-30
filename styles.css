@@ -436,22 +436,34 @@ button {
 .hero-dots {
   display: flex;
   align-items: center;
-  gap: 0.45rem;
+  gap: 0.25rem;
 }
 
 .hero-dot {
+  position: relative;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  border: none;
+  background: transparent;
+  padding: 0;
+  display: grid;
+  place-items: center;
+}
+
+.hero-dot::before {
+  content: '';
   width: 9px;
   height: 9px;
   border-radius: 999px;
-  border: none;
-  background: rgba(255, 255, 255, 0.42);
-  padding: 0;
-  transition: width 0.25s ease, background 0.25s ease;
+  background: rgba(255, 255, 255, 0.55);
+  transition: width 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
 }
 
-.hero-dot.active {
-  width: 24px;
+.hero-dot.active::before {
+  width: 22px;
   background: var(--gold);
+  box-shadow: 0 0 10px rgba(212, 155, 56, 0.65);
 }
 
 @media (max-width: 720px) {
@@ -1390,7 +1402,7 @@ button {
 }
 
 .mobile-sticky-bar .sticky-wa {
-  background: #258d50;
+  background: #166534;
 }
 
 .mobile-sticky-bar .sticky-menu {
@@ -1796,9 +1808,7 @@ body {
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
 }
 
-.hero-dot.active {
-  box-shadow: 0 0 10px rgba(212, 155, 56, 0.65);
-}
+/* removed duplicate hero-dot.active override */
 
 /* Buttons Depth */
 .btn-primary {
@@ -1836,8 +1846,9 @@ body {
   display: inline-block;
   padding: 0.15rem 0.55rem;
   border-radius: 999px;
-  background: rgba(212, 155, 56, 0.14);
-  color: var(--spice);
+  background: rgba(212, 155, 56, 0.16);
+  color: #7f3012;
+  font-weight: 700;
 }
 
 /* Menu Filter Pills */
