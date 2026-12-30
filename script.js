@@ -31,12 +31,16 @@ document.addEventListener('DOMContentLoaded', () => {
   /* ---------- Bilingual EN / ಕನ್ನಡ Switcher ---------- */
   const langBtns = document.querySelectorAll('.lang-btn');
   const translatableEls = document.querySelectorAll('[data-en][data-kn]');
+  const langBlocks = document.querySelectorAll('[data-lang-block]');
 
   function setLanguage(lang) {
     document.documentElement.lang = lang === 'kn' ? 'kn' : 'en';
     translatableEls.forEach((el) => {
       const value = lang === 'kn' ? el.dataset.kn : el.dataset.en;
       if (value) el.innerHTML = value;
+    });
+    langBlocks.forEach((block) => {
+      block.hidden = block.dataset.langBlock !== lang;
     });
     langBtns.forEach((btn) => {
       btn.classList.toggle('active', btn.dataset.lang === lang);
