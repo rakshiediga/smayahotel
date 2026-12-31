@@ -26,9 +26,27 @@
   </url>
   <url>
     <loc>https://smayahotel.vercel.app/location/thirthahalli/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://smayahotel.vercel.app/location/thirthahalli/best-hotel-in-thirthahalli.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://smayahotel.vercel.app/location/thirthahalli/best-non-veg-hotel-in-thirthahalli.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://smayahotel.vercel.app/location/thirthahalli/biryani-hotel-in-thirthahalli.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://smayahotel.vercel.app/contact/</loc>
